@@ -6,7 +6,7 @@ public class MadiunMobil extends LayananTransportasi {
 
     @Override
     public double hitungTarif() {
-        int duaDigitNIM = 0; 
+        int duaDigitNIM = 12; 
         double biayaAdmin = 3000 + (duaDigitNIM * 100);
         return (5000 * jarak) + biayaAdmin;
     }
